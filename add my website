@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <!-- метаданные -->
+  <meta charset="utf-8">
+  <meta name="author" content="Миллер Богдан">
+  <meta name="description" content="Тестовая страница">
+  <meta name="keywords" content="Тест,проверка,html">
+<title>Главная страница</title>
+</head>
+<body>
+  <!-- различные теги -->
+  <h1> <b> <em> Заголовок <small> 1 </small> </em> </b> </h1>
+  <h2> <strike> Заголовок <big> 2 </big> </strike> </h2>
+
+<pre>function some()
+{
+  return "some"
+}</pre>
+
+<code> let x = 0; </code>
+
+     <br> a<sup>2</sup> <br>
+     H<sub>2</sub>O
+
+  <br> <abbr title="HyperText Markup Language "> HTML </abbr>
+
+    <address>
+      Barnaul, Russia
+    </address>
+    <!--Списки -->
+    <ol start="1" type="1">
+      <li> <big> Купи молоко </big> </li>
+      <li> <b> Купи Хлеб </b>  </li>
+      <li>Купи Сахар  </li>
+    </ol>
+   <ul>
+     <li> <big> Купи молоко </big> </li>
+     <li> <b> Купи Хлеб </b>  </li>
+     <li>Купи Сахар  </li>
+   </ul>
+   <!-- Важные атрибуты! -->
+   <p title="Some">Some text   </p>
+   <ol start=""> </ol>
+   <!-- Ссылкт -->
+   <a href="#bottomOfPage"> Вниз <a/><br>
+
+   <a href="https://Google.com" target="_blank"
+    title="Нажмите чтобы перейти">Перейти в Google</a> <br>
+   <a href="about.html" target="_blank">Перейти на страницу про нас </a>
+
+   <a name="bottomOfPage"></a><br>
+
+
+  <a href="mailto:bogdanmiller08@gmail.com"> Написать на почту автора сайта </a><br>
+
+
+</body>
+</html>
